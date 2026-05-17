@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  api:
+    build: .
+    container_name: stock-lstm-api
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./artifacts:/app/artifacts   # artefatos persistidos no host
+    restart: unless-stopped
+    environment:
+      - PYTHONUNBUFFERED=1

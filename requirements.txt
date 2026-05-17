@@ -1,0 +1,17 @@
+# Dependências do projeto Stock LSTM
+
+yfinance>=0.2.50
+pandas==2.2.2
+numpy==1.26.4
+ 
+# Machine Learning
+tensorflow==2.16.1
+scikit-learn==1.5.0
+joblib==1.4.2
+ 
+# API
+flask==3.0.3
+psutil==5.9.8
+ 
+# Visualização
+matplotlib==3.9.0
