@@ -4,6 +4,10 @@ Modelo LSTM de previsão do preço de fechamento da ação **Apple Inc. (AAPL)**
 
 ---
 
+# Pitch
+
+https://youtu.be/EAL86pSjO9Y
+
 ## Estrutura do projeto
 
 ```
