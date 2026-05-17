@@ -132,7 +132,6 @@ curl -X POST http://localhost:5000/predict `
 ### Inicializar o Docker Desktop na m´quina
 
 ```bash
-# Após treinar o modelo (artifacts/ deve existir):
 docker-compose up --build
 ```
 
